@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "title": "USB card",
+    "description": "With built-in NFC technology, our USB-CARD allows you to effortlessly share your contact information, portfolio, and social media profiles with just a tap.",
+    "icon": "FaIdCard",
+    "path": "/bcard"
+  },
+  {
+    "id": 2,
+    "title": "Marketing Ideas",
+    "description": "A variety of marketing strategies tailored to your niche and target audience. These marketing ideas aim to boost your online presence, attract customers, and generate sales.",
+    "icon": "FaRegLightbulb"
+  },
+  {
+    "id": 3,
+    "title": "Data Entry Work",
+    "description": "Efficient data entry services to streamline and manage data for businesses. Data entry tasks are handled by a skilled team, allowing you to focus on core business operations.",
+    "icon": "FaClipboardList"
+  },
+  {
+    "id": 4,
+    "title": "Professional Website Design",
+    "description": "Creation of professional and user-friendly website designs that represent your brand effectively. These websites are designed to leave a lasting impression on visitors and improve user experience.",
+    "icon": "FaGlobe"
+  },
+  {
+    "id": 5,
+    "title": "Poster and Graphics Design",
+    "description": "Creative design services for posters, graphics, and visual content that enhance your brand's identity and promotional efforts.",
+    "icon": "FaBalanceScale"
+  },
+  {
+    "id": 6,
+    "title": "Software and App Development",
+    "description": "Cutting-edge software and app development solutions tailored to meet your specific business requirements. These applications can range from inventory management to customer engagement tools.",
+    "icon": "FaDesktop"
+  },
+  {
+    "id": 7,
+    "title": "BALANCEXE - Inventory Management Software",
+    "description": "Unique Snapbox's proprietary inventory management software, BALANCEXE, designed to efficiently manage and track inventory for businesses.",
+    "icon": "FaBalanceScale"
+  },
+  {
+    "id": 8,
+    "title": "Amazon Franchise and Online Selling Platforms",
+    "description": "Opportunity to become part of the Amazon Franchise and sell products on other major online platforms like Flipkart and Meesho, reaching a wide customer base.",
+    "icon": "FaMobileAlt"
+  },
+  {
+    "id": 9,
+    "title": "GST Registration and Business Consultancy",
+    "description": "Assistance with GST registration at a minimal cost, along with free business consultancy services to help entrepreneurs overcome business-related challenges.",
+    "icon": "FaFileAlt"
+  },
+  {
+    "id": 10,
+    "title": "Call Consultancy Services",
+    "description": "Unparalleled customer support in the form of call consultancy services, catering to the needs of clients in the Barak Valley region.",
+    "icon": "FaPhoneAlt"
+  },
+  {
+    "id": 11,
+    "title": "Worldwide Online Product Selling",
+    "description": "Assistance in selling products on various prominent online platforms worldwide, expanding businesses to global markets.",
+    "icon": "FaShoppingCart"
+  },
+  {
+    "id": 12,
+    "title": "10,000+ Designs on 5 Platforms",
+    "description": "A vast collection of over 10,000 designs across five platforms, allowing businesses to customize their websites according to their preferences.",
+    "icon": "FaPencilAlt"
+  },
+  {
+    "id": 13,
+    "title": "Social Media Marketing",
+    "description": "Promoting brands and content on various social media platforms such as Facebook, Instagram, Twitter, LinkedIn, etc.",
+    "icon": "FaChartLine"
+  },
+  {
+    "id": 14,
+    "title": "Video Marketing",
+    "description": "Creating and sharing video content to engage and educate audiences. This includes platforms like YouTube and TikTok.",
+    "icon": "FaVideo"
+  }
+]

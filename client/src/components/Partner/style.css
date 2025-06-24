@@ -1,0 +1,12 @@
+@media screen and (max-width: 768px) {
+  .carousel .slider-wrapper .slider .slide {
+    width: 80% !important; /* Adjust the width of the slides as needed */
+  }
+}
+
+/* Example media query for larger screens */
+@media screen and (min-width: 769px) {
+  .carousel .slider-wrapper .slider .slide {
+    width: 60% !important; /* Adjust the width of the slides as needed */
+  }
+}
